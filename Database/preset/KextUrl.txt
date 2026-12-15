@@ -37,6 +37,7 @@ LucyRTL8125Ethernet.kext | https://github.com/Mieze/LucyRTL8125Ethernet
 MacHyperVSupport.kext | https://github.com/acidanthera/MacHyperVSupport
 NightShiftEnabler.kext | https://github.com/cdf/NightShiftEnabler
 NootedRed.kext | https://git.chefkiss.dev/AppleHax/NootedRed
+NootRX.kext | https://git.chefkiss.dev/AppleHax/NootRX
 NoTouchID.kext | https://github.com/al3xtjames/NoTouchID
 NVMeFix.kext | https://github.com/acidanthera/NVMeFix
 Polaris22Fixup.kext | https://github.com/Baio1977/Polaris22Fixup
@@ -47,7 +48,7 @@ RestrictEvents.kext | https://github.com/acidanthera/RestrictEvents
 RTCMemoryFixup.kext | https://github.com/acidanthera/RTCMemoryFixup
 SimpleHDA.kext | https://github.com/laobamac/SimpleHDA
 SMCAMDProcessor.kext | https://github.com/trulyspinach/SMCAMDProcessor
-SMCRadeonSensors.kext | https://github.com/ChefKissInc/SMCRadeonSensors
+SMCRadeonSensors.kext | https://git.chefkiss.dev/AppleHax/SMCRadeonSensors
 USBInjectAll.kext | https://github.com/daliansky/OS-X-USB-Inject-All
 USBToolBox.kext | https://github.com/USBToolBox/kext
 VirtualSMC.kext | https://github.com/acidanthera/VirtualSMC
