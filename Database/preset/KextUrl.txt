@@ -59,6 +59,7 @@ VoodooInput.kext | https://github.com/acidanthera/VoodooInput
 VoodooPS2Controller.kext | https://github.com/acidanthera/VoodooPS2
 VoodooRMI.kext | https://github.com/VoodooSMBus/VoodooRMI
 VoodooSMBus.kext | https://github.com/VoodooSMBus/VoodooRMI
+AlpsHID.kext | https://github.com/Baio1977/AlpsHID
 WhateverGreen.kext | https://github.com/acidanthera/WhateverGreen
 YogaSMC.kext | https://github.com/zhen-zen/YogaSMC
 iBridged.kext | https://github.com/Carnations-Botanica/iBridged
