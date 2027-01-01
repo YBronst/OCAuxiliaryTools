@@ -1,4 +1,5 @@
 ALC256.kext | https://github.com/ic005k/ALC256
+AlpsHID.kext | https://github.com/Baio1977/AlpsHID
 AMDRyzenCPUPowerManagement.kext | https://github.com/trulyspinach/SMCAMDProcessor
 AMFIPass.kext | https://github.com/kaoskinkae/AMFIPass
 AdvancedMap.kext | https://github.com/notjosh/AdvancedMap
